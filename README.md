@@ -1,5 +1,7 @@
 # Default 401/403/404 styles stay active after leaving the page (cacheComponents)
 
+issue: https://github.com/vercel/next.js/issues/103767
+
 1. `npm install && npm run build && npm start`
 2. Open http://localhost:3000
 3. Click "Missing" (a page that calls `notFound()`)
